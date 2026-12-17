@@ -1,0 +1,11 @@
+<CommunityApplications>
+  <Profile>
+    Official Unraid template for [Immich Kiosk](https://immichkioska.app), maintained by its developer. Immich Kiosk shows highly configurable slideshows of your Immich photos and videos on browsers and devices.
+
+    Kiosk is configured with a `config.yaml` in the container's config folder. See the [documentation](https://docs.immichkiosk.app) for setup and options, and [GitHub issues](https://github.com/damongolding/immich-kiosk/issues) for support.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/damongolding/immich-kiosk-unraid/main/icon.svg</Icon>
+  <WebPage>https://github.com/damongolding/immich-kiosk</WebPage>
+  <DonateLink>https://www.buymeacoffee.com/damongolding</DonateLink>
+  <DonateText>If this project has been helpful to you and you wish to support me, you can do so with the link below 🙂.</DonateText>
+</CommunityApplications>
